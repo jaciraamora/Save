@@ -1,0 +1,277 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>RSVP</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#efefef;
+padding:20px 10px;
+display:flex;
+justify-content:center;
+}
+
+.container{
+width:100%;
+max-width:420px;
+background:#fff;
+border-radius:0px;
+overflow:hidden;
+}
+
+.topo{
+width:100%;
+height:260px;
+background:url('imagem-casal.jpg') center center/cover no-repeat;
+}
+
+.content{
+padding:35px 28px;
+}
+
+h1{
+font-size:30px;
+font-weight:700;
+color:#1f2d45;
+text-align:center;
+margin-bottom:8px;
+}
+
+.data{
+text-align:center;
+font-size:18px;
+color:#8d8d8d;
+margin-bottom:20px;
+font-weight:300;
+}
+
+.confirmar{
+text-align:center;
+font-size:18px;
+font-weight:600;
+color:#0088a9;
+margin-bottom:45px;
+}
+
+.countdown{
+display:flex;
+justify-content:space-between;
+text-align:center;
+margin-bottom:55px;
+}
+
+.numero{
+font-size:42px;
+font-weight:700;
+color:#000;
+line-height:1;
+}
+
+.label{
+font-size:16px;
+color:#555;
+margin-top:6px;
+}
+
+.section-title{
+font-size:18px;
+font-weight:600;
+color:#495162;
+margin-bottom:18px;
+}
+
+.radio-group{
+display:flex;
+gap:25px;
+margin-bottom:30px;
+}
+
+.radio-item{
+display:flex;
+align-items:center;
+gap:10px;
+font-size:18px;
+color:#222;
+}
+
+input[type="radio"]{
+width:20px;
+height:20px;
+accent-color:#0088a9;
+}
+
+.form-group{
+margin-bottom:28px;
+}
+
+.form-group label{
+display:block;
+font-size:18px;
+font-weight:600;
+color:#495162;
+margin-bottom:12px;
+}
+
+input[type="text"]{
+width:100%;
+height:72px;
+border:2px solid #d9d9d9;
+border-radius:18px;
+padding:0 22px;
+font-size:20px;
+outline:none;
+color:#333;
+}
+
+input[type="text"]::placeholder{
+color:#b2b2b2;
+}
+
+.add{
+font-size:18px;
+font-weight:500;
+color:#0088a9;
+cursor:pointer;
+margin-top:5px;
+}
+
+button{
+width:100%;
+height:74px;
+border:none;
+border-radius:22px;
+background:#0088a9;
+color:#fff;
+font-size:24px;
+font-weight:500;
+cursor:pointer;
+margin-top:10px;
+}
+
+button:hover{
+opacity:.95;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="container">
+
+<div class="topo"></div>
+
+<div class="content">
+
+<h1>Kreuwer & Dissolândia</h1>
+
+<div class="data">
+08/08/2026
+</div>
+
+<div class="confirmar">
+Favor confirmar até 18/07/2026
+</div>
+
+<div class="countdown">
+
+<div>
+<div class="numero">51</div>
+<div class="label">Dias</div>
+</div>
+
+<div>
+<div class="numero">10</div>
+<div class="label">Horas</div>
+</div>
+
+<div>
+<div class="numero">51</div>
+<div class="label">Min</div>
+</div>
+
+<div>
+<div class="numero">34</div>
+<div class="label">Seg</div>
+</div>
+
+</div>
+
+<div class="section-title">
+Confirma presença?
+</div>
+
+<div class="radio-group">
+
+<label class="radio-item">
+<input type="radio" name="presenca">
+<span>Sim</span>
+</label>
+
+<label class="radio-item">
+<input type="radio" name="presenca">
+<span>Não</span>
+</label>
+
+</div>
+
+<div class="form-group">
+
+<label>Seu Nome</label>
+
+<input type="text" placeholder="Nome completo">
+
+</div>
+
+<div class="form-group">
+
+<label>Escolha o grupo</label>
+
+<div class="radio-group">
+
+<label class="radio-item">
+<input type="radio" name="grupo">
+<span>NOIVO</span>
+</label>
+
+<label class="radio-item">
+<input type="radio" name="grupo">
+<span>NOIVA</span>
+</label>
+
+</div>
+
+</div>
+
+<div class="form-group">
+
+<label>Acompanhantes</label>
+
+<div class="add">
++ Adicionar acompanhante
+</div>
+
+</div>
+
+<button>
+Enviar Confirmação
+</button>
+
+</div>
+</div>
+
+</body>
+</html>
